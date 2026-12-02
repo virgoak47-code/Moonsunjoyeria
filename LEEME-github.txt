@@ -1,0 +1,14 @@
+MOONSUN PARA GITHUB PAGES - SOLO PARA TI, NO PARA EL CLIENTE
+
+1. Sube index.html a un repositorio nuevo en GitHub (por ejemplo moonsun).
+2. En Settings > Pages, elige Deploy from a branch, rama main, carpeta / (root).
+3. Espera 1-2 minutos y abre el enlace que te da GitHub, algo como tunombre.github.io/moonsun
+4. Prueba el Panel del negocio al final de la página, clave 1234.
+5. El número de WhatsApp de ejemplo es ficticio +52 983 123 4567, cámbialo por el real antes de entregar.
+
+PARA QUE EL CLIENTE LO HAGA POR SU CUENTA (sin ayuda de nadie):
+6. El cliente entra al Panel del negocio (clave 1234), sube sus fotos y pone sus precios en cada pieza. Eso se guarda en su celular.
+7. En el mismo panel, en "Respaldo de tu catálogo", toca "Descargar página actualizada para publicar". Le baja un archivo index.html ya con sus fotos y precios.
+8. En GitHub, en su repositorio, toca Add file > Upload files, arrastra ese index.html nuevo y toca Commit changes (reemplaza el anterior).
+9. Espera 1-2 minutos y la página pública ya muestra sus precios nuevos.
+10. El respaldo .json es solo una copia de seguridad, no actualiza la página. Lo que publica es el index.html descargado en el paso 7.
